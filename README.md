@@ -1,2 +1,5 @@
-# OptenixSolutions
-this is E commerce website
+<<<<<<< HEAD
+...GitHub version...
+=======
+...your version...
+>>>>>>> 85d8078
